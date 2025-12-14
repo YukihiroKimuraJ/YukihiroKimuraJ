@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Yukihiro 👋
 
-<!--
-**YukihiroKimuraJ/YukihiroKimuraJ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+Infrastructure Engineer transitioning from legacy to modern cloud-native technologies.
 
-Here are some ideas to get you started:
+- 🏆 AWS All 12 Certifications (achieved in 3 months)
+- 🌱 Currently learning Go, Kubernetes, and modern infrastructure
+- 🎯 Goal: World-class infrastructure engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- **Cloud**: AWS (All 12 certifications)
+- **Languages**: Go, Java
+- **Tools**: Docker, Terraform, Prometheus
+- **Current Project**: [CloudOps Monitor](https://github.com/YukihiroKimuraJ/cloudops-monitor)
+
+## 📫 Contact
+- Email: yk24dec21@gmail.com
+- [Findy](https://findy-code.io/) | [Lapras](https://lapras.com/)
