@@ -1,18 +1,24 @@
-# Hi, I'm Yukihiro 👋
+# Yukihiro Kimura
 
-## 🚀 About Me
-Infrastructure Engineer transitioning from legacy to modern cloud-native technologies.
+Infrastructure Engineer | Go | AWS | Cloud-Native
 
-- 🏆 AWS All 12 Certifications (achieved in 3 months)
-- 🌱 Currently learning Go, Kubernetes, and modern infrastructure
-- 🎯 Goal: World-class infrastructure engineer
+## What I Build
 
-## 🛠️ Tech Stack
-- **Cloud**: AWS (All 12 certifications)
-- **Languages**: Go, Java
-- **Tools**: Docker, Terraform, Prometheus
-- **Current Project**: [CloudOps Monitor](https://github.com/YukihiroKimuraJ/cloudops-monitor)
+Production-ready tools with Go, focusing on observability and reliability.
 
-## 📫 Contact
-- Email: yk24dec21@gmail.com
-- [Findy](https://findy-code.io/skills-share/zJ87gNjaTHG3l/)
+- **[CloudOps Monitor](https://github.com/YukihiroKimuraJ/cloudops-monitor)** - Concurrent HTTP endpoint monitoring tool with structured logging (slog), graceful shutdown, Docker support
+
+## Writing
+
+- [レガシーインフラエンジニアがGo言語でURL監視ツールを作った話](https://zenn.dev/yukihirokimuraj/articles/13ee8236b029d6)
+- [Go 1.21 slogで構造化ログを実装する](https://zenn.dev/yukihirokimuraj/articles/2a79afcbaaec05)
+
+## Background
+
+- 8 years in infrastructure engineering
+- AWS All 12 Certifications (3 months)
+- Currently: Legacy Java/Oracle → Modern Go/Kubernetes
+
+## Contact
+
+[Findy](https://findy-code.io/skills-share/zJ87gNjaTHG3l/) | yk24dec21@gmail.com
