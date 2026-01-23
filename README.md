@@ -15,4 +15,4 @@ Infrastructure Engineer transitioning from legacy to modern cloud-native technol
 
 ## 📫 Contact
 - Email: yk24dec21@gmail.com
-- [Findy](https://findy-code.io/) | [Lapras](https://lapras.com/)
+- [Findy](https://findy-code.io/skills-share/zJ87gNjaTHG3l/)
