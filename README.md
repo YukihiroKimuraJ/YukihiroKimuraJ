@@ -21,4 +21,4 @@ Production-ready tools with Go, focusing on observability and reliability.
 
 ## Contact
 
-[Findy](https://findy-code.io/skills-share/zJ87gNjaTHG3l/) | yk24dec21@gmail.com
+yk24dec21@gmail.com
